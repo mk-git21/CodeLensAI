@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-electron/
+release/
+.test-*/
+*.log
+
+# Local configuration and signing credentials
+.env
+.env.*
+!.env.example
+.npmrc
+*.key
+*.pem
+*.pfx
+*.p12

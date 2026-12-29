@@ -1,0 +1,33 @@
+.cl-code-view {
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  overflow: hidden;
+}
+
+.cl-code-view .monaco-editor .cl-added { background: #e4f9eb; }
+.cl-code-view .monaco-editor .cl-removed { background: #ffe8e8; }
+.cl-code-view .monaco-editor .cl-added-number { color: #18824b; }
+.cl-code-view .monaco-editor .cl-removed-number { color: #bc4545; }
+
+.cl-code-view .cl-added-marker,
+.cl-code-view .cl-modified-marker {
+  margin-left: 5px;
+  border-left: 3px solid #38b36d;
+}
+
+.cl-code-view .cl-modified-marker { border-color: #5597e9; }
+
+.cl-code-view .cl-removed-marker::after {
+  position: absolute;
+  top: -4px;
+  left: 4px;
+  content: '';
+  border: 4px solid transparent;
+  border-left: 7px solid #ef6767;
+}
+
+.cl-code-view .cl-removed-marker.at-end::after { top: calc(100% - 4px); }
+.cl-code-view .cl-active-line { background:rgba(38,100,239,.07); box-shadow:inset 3px 0 #3069ef; }
+.cl-code-view .cl-hover-token { background:#c7ddff; border-radius:3px; border-bottom:2px dotted #1755de; }
+.cl-code-view .cl-same-token { background:#dfebff; border-radius:3px; }

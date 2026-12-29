@@ -1,0 +1,47 @@
+.engine-picker{display:flex;gap:3px;background:#edf1f7;border-radius:9px;padding:4px}
+.engine-picker button{flex:1;font-weight:550}
+.engine-picker button[aria-pressed=true]{color:#244ed7;background:white;box-shadow:0 1px 4px #1d315a25}
+.api-fields label{display:grid;gap:6px;margin-top:13px;font-size:13px;font-weight:550}
+.api-fields input:not([type=checkbox]){color:#1e2c48;border:1px solid #cdd5e3;padding:9px 10px;border-radius:6px;background:#fbfcfe;font:14px Consolas,monospace;width:100%}
+.api-fields label.forget{display:flex;align-items:center;font-weight:400;color:#5e6b81}
+.ai-settings.panel{width:min(614px,93vw);padding-bottom:0;scroll-padding:62px 0 94px}
+.ai-settings.panel>header{position:sticky;top:-22px;z-index:3;background:#fff;margin:-22px -26px 14px;padding:15px 26px 12px;border-bottom:var(--line)}
+.ai-settings.panel>p:last-child{margin-bottom:22px}
+.engine-actions{position:sticky;bottom:0;z-index:1;background:white;border-top:var(--line);display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px;margin:15px -26px 0;padding:12px 26px 15px}
+.engine-actions p.err{width:100%;margin:0}
+.engine-actions .prompt-invalid{margin-right:auto;padding:5px 0;color:#ae2435;font-size:12px}
+.effort-setting{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;font-weight:550;font-size:13px}
+.effort-setting select{width:52%;padding:7px 9px;border:1px solid #cdd5e3;border-radius:6px;background:#fbfcfe;font-weight:400}
+.prompt-editor{border-top:var(--line);padding-top:10px;scroll-margin-bottom:18px}
+.prompt-editor .prompt-toggle{display:flex;justify-content:space-between;width:100%;padding:5px 0;font-weight:550}
+.prompt-toggle[aria-expanded=true] svg{transform:rotate(180deg)}
+.prompt-editor textarea{display:block;width:100%;height:clamp(120px,18vh,188px);min-height:96px;resize:vertical;user-select:text;border:1px solid #cdd5e3;background:#fbfcfe;color:#1e2c48;font:inherit;font-size:13px;line-height:1.6;padding:9px 10px;border-radius:6px;margin:10px 0 4px}
+.prompt-editor textarea:focus{outline:2px solid #90affb;outline-offset:-1px}
+.prompt-tools{display:flex;align-items:center;gap:4px;font-size:13px;color:#2451d3}
+.prompt-tools small{margin-right:auto;color:var(--hint);font-size:12px;font-variant-numeric:tabular-nums}
+.api-fields .model-caption{display:flex;justify-content:space-between;align-items:center;margin:10px 0 4px}
+.api-fields .model-caption label{margin:0}
+.model-caption button{color:#2855d6;font-size:13px;padding:4px 0 4px 12px}
+.model-combo{position:relative}
+.model-entry{display:flex;gap:8px}
+.app .model-entry .model-trigger{display:flex;align-items:center;justify-content:space-between;flex:1;min-width:0;border:1px solid #cdd5e3;color:#1e2c48;font:14px Consolas,monospace;background:#fbfcfe;min-height:37px}
+.model-trigger[aria-expanded=true]{outline:2px solid #7198ff}
+.model-trigger small{margin-left:auto;color:var(--hint);font:12px 'Segoe UI','Microsoft YaHei UI',sans-serif}
+.model-trigger[aria-expanded=true] svg{transform:rotate(180deg)}
+.model-entry input{flex:1;min-width:0}
+.app .model-entry button{padding:7px 10px;color:#2451d3}
+.model-picker{position:absolute;left:0;right:0;top:100%;z-index:2;border:1px solid #b4c7ed;border-radius:8px;margin-top:6px;background:white;overflow:hidden;box-shadow:0 8px 22px #26396e29}
+.model-search{display:flex;gap:5px;padding:4px 7px 4px 11px;align-items:center;border-bottom:var(--line);color:#67758a}
+.model-search small{white-space:nowrap;font-variant-numeric:tabular-nums}
+.api-fields .model-search input[type=search]{flex:1;min-width:0;background:white;border:0;padding:6px;font:inherit}
+.model-list{max-height:min(182px,23vh);overflow:auto;padding:4px}
+.model-list button{display:flex;width:100%;justify-content:space-between;padding:7px 9px;font:14px Consolas,monospace}
+.model-list button[aria-selected=true]{color:#174fd7;background:#edf2ff}
+.model-hint,.model-empty{padding:8px 12px;color:var(--hint);font-size:12px;line-height:1.5}
+.model-hint{border-top:var(--line);background:#f7f9fc}
+.model-empty{text-align:center}
+.api-fields .good,.api-fields .err{font-size:13px}
+.app .shade{z-index:60}
+.app .menus .dropdown{z-index:50}
+.floating-layer{position:fixed;inset:0;pointer-events:none;z-index:30}
+.floating-layer .hovercard{pointer-events:auto}
